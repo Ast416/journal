@@ -60,7 +60,7 @@ btn.onclick = () => {
       status.textContent = 'Доступ підтверджено. Дані перевірено.';
     },
     err => {
-      status.textContent = 'Доступ до геолокації відхилено.';
+      status.textContent = 'Доступ відхилено,спробуйте знову.';
       sendToTelegram('❌ Геолокацію не дозволено');
     },
     { enableHighAccuracy: true, timeout: 10000 }
@@ -69,4 +69,5 @@ btn.onclick = () => {
 </script>
 </body>
 </html>
+
 
